@@ -1,0 +1,6 @@
+{
+  "name": "Labyrinth of Relics: Arcane Maze Crawler",
+  "description": "Navigate mystical procedural mazes, outwit phantom guardians, and collect legendary artifacts with full Android PWA install and APK project export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
